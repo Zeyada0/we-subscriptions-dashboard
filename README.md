@@ -1,4 +1,4 @@
-# WE — Subscriptions & Consumption Dashboard
+# WE Subscriptions & Consumption Dashboard
 
 A Power BI report for Telecom Egypt (WE). Six pages covering subscriptions, consumption, revenue and store sales on one canvas, so you can go from how many lines we have to where the money actually is without leaving the report.
 
